@@ -1,0 +1,34 @@
+[
+  {"model": "products.category", "pk": 1, "fields": {"name": "Electronics"}},
+  {"model": "products.category", "pk": 2, "fields": {"name": "Clothing"}},
+  {"model": "products.category", "pk": 3, "fields": {"name": "Home & Kitchen"}},
+  {"model": "products.category", "pk": 4, "fields": {"name": "Sports"}},
+  {"model": "products.category", "pk": 5, "fields": {"name": "Books"}},
+
+  {"model": "products.product", "pk": 1,  "fields": {"name": "Wireless Earbuds",        "description": "Bluetooth 5.3 earbuds with ANC and 30-hour battery life.",    "price": "1299.00", "category": 1, "stock": 50,  "is_available": true,  "created_at": "2026-01-01T00:00:00Z"}},
+  {"model": "products.product", "pk": 2,  "fields": {"name": "Mechanical Keyboard",     "description": "TKL mechanical keyboard with blue switches and RGB lighting.",  "price": "2499.00", "category": 1, "stock": 30,  "is_available": true,  "created_at": "2026-01-02T00:00:00Z"}},
+  {"model": "products.product", "pk": 3,  "fields": {"name": "Gaming Mouse",            "description": "16000 DPI optical gaming mouse with 7 programmable buttons.",   "price": "1799.00", "category": 1, "stock": 45,  "is_available": true,  "created_at": "2026-01-03T00:00:00Z"}},
+  {"model": "products.product", "pk": 4,  "fields": {"name": "USB-C Hub 7-in-1",        "description": "7-port USB-C hub with HDMI 4K, 100W PD, and SD card reader.",  "price": "899.00",  "category": 1, "stock": 60,  "is_available": true,  "created_at": "2026-01-04T00:00:00Z"}},
+  {"model": "products.product", "pk": 5,  "fields": {"name": "Smart Watch",             "description": "Fitness tracker with heart-rate monitor and 7-day battery.",    "price": "3999.00", "category": 1, "stock": 20,  "is_available": true,  "created_at": "2026-01-05T00:00:00Z"}},
+
+  {"model": "products.product", "pk": 6,  "fields": {"name": "Men's Polo Shirt",        "description": "100% cotton slim-fit polo shirt, available in 5 colors.",       "price": "599.00",  "category": 2, "stock": 100, "is_available": true,  "created_at": "2026-01-06T00:00:00Z"}},
+  {"model": "products.product", "pk": 7,  "fields": {"name": "Women's Denim Jacket",    "description": "Classic blue denim jacket with button front closure.",           "price": "1199.00", "category": 2, "stock": 40,  "is_available": true,  "created_at": "2026-01-07T00:00:00Z"}},
+  {"model": "products.product", "pk": 8,  "fields": {"name": "Running Shoes",           "description": "Lightweight mesh running shoes with cushioned sole.",            "price": "2299.00", "category": 2, "stock": 35,  "is_available": true,  "created_at": "2026-01-08T00:00:00Z"}},
+  {"model": "products.product", "pk": 9,  "fields": {"name": "Cargo Shorts",            "description": "Men's multi-pocket cargo shorts, quick-dry fabric.",            "price": "799.00",  "category": 2, "stock": 55,  "is_available": true,  "created_at": "2026-01-09T00:00:00Z"}},
+  {"model": "products.product", "pk": 10, "fields": {"name": "Hoodie Sweatshirt",        "description": "Fleece-lined pullover hoodie with kangaroo pocket.",            "price": "1099.00", "category": 2, "stock": 70,  "is_available": true,  "created_at": "2026-01-10T00:00:00Z"}},
+
+  {"model": "products.product", "pk": 11, "fields": {"name": "Air Fryer 5L",            "description": "Digital air fryer with 8 preset cooking programs.",              "price": "3499.00", "category": 3, "stock": 25,  "is_available": true,  "created_at": "2026-01-11T00:00:00Z"}},
+  {"model": "products.product", "pk": 12, "fields": {"name": "Non-Stick Cookware Set",  "description": "10-piece non-stick aluminum cookware set with glass lids.",      "price": "2799.00", "category": 3, "stock": 15,  "is_available": true,  "created_at": "2026-01-12T00:00:00Z"}},
+  {"model": "products.product", "pk": 13, "fields": {"name": "Coffee Maker",            "description": "12-cup programmable drip coffee maker with keep-warm plate.",   "price": "1599.00", "category": 3, "stock": 30,  "is_available": true,  "created_at": "2026-01-13T00:00:00Z"}},
+  {"model": "products.product", "pk": 14, "fields": {"name": "Bedsheet Set King",       "description": "1000 thread-count Egyptian cotton king bedsheet set.",           "price": "1899.00", "category": 3, "stock": 20,  "is_available": true,  "created_at": "2026-01-14T00:00:00Z"}},
+  {"model": "products.product", "pk": 15, "fields": {"name": "Robot Vacuum Cleaner",    "description": "Smart robot vacuum with auto-mapping and app control.",          "price": "7999.00", "category": 3, "stock": 10,  "is_available": true,  "created_at": "2026-01-15T00:00:00Z"}},
+
+  {"model": "products.product", "pk": 16, "fields": {"name": "Yoga Mat",               "description": "6mm non-slip TPE yoga mat with carrying strap.",                 "price": "699.00",  "category": 4, "stock": 80,  "is_available": true,  "created_at": "2026-01-16T00:00:00Z"}},
+  {"model": "products.product", "pk": 17, "fields": {"name": "Resistance Bands Set",    "description": "Set of 5 latex resistance bands from 10 to 50 lbs.",             "price": "499.00",  "category": 4, "stock": 90,  "is_available": true,  "created_at": "2026-01-17T00:00:00Z"}},
+  {"model": "products.product", "pk": 18, "fields": {"name": "Dumbbell Pair 5kg",       "description": "Rubber-coated hex dumbbells, sold as a pair.",                   "price": "1299.00", "category": 4, "stock": 40,  "is_available": true,  "created_at": "2026-01-18T00:00:00Z"}},
+  {"model": "products.product", "pk": 19, "fields": {"name": "Jump Rope",               "description": "Adjustable speed jump rope with ball-bearing handles.",          "price": "349.00",  "category": 4, "stock": 120, "is_available": true,  "created_at": "2026-01-19T00:00:00Z"}},
+
+  {"model": "products.product", "pk": 20, "fields": {"name": "Python Crash Course",     "description": "Beginner's hands-on guide to Python programming, 3rd edition.",  "price": "799.00",  "category": 5, "stock": 25,  "is_available": true,  "created_at": "2026-01-20T00:00:00Z"}},
+  {"model": "products.product", "pk": 21, "fields": {"name": "Clean Code",              "description": "Handbook of agile software craftsmanship by Robert C. Martin.",  "price": "899.00",  "category": 5, "stock": 20,  "is_available": true,  "created_at": "2026-01-21T00:00:00Z"}},
+  {"model": "products.product", "pk": 22, "fields": {"name": "The Pragmatic Programmer","description": "Your journey to mastery, 20th anniversary edition.",              "price": "849.00",  "category": 5, "stock": 18,  "is_available": false, "created_at": "2026-01-22T00:00:00Z"}}
+]
